@@ -1,0 +1,17 @@
+/*
+!/05_Mathematical_Formulation/
+!/06_Benchmark_Data/
+!/07_MATLAB_Source/
+!/08_Verification/
+!/09_Validation/
+!/10_Numerical_Experiments/
+!/11_Uncertainty_Analysis/
+!/12_Results/
+!/13_Figures/
+!/14_Tables/
+!/17_Reproducibility/
+!/README.md
+!/.gitignore
+*.asv
+*~
+

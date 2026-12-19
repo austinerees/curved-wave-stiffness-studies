@@ -1,0 +1,8 @@
+Regime,Test_Configuration,Independent_Reference,RelErr_Full_Jacobian,RelErr_Omitted_Leibniz,Frozen_Tolerance,Status
+R1 (QS Wave),BoxBarge sinusoidal wave (p_Gamma = 0),Closed-form analytical + CS,7.02479389002356e-15,NaN,1e-12,PASS
+R1 (Airy FK Wave),BoxBarge Airy FK wave (p_Gamma != 0),Closed-form 1D Leibniz GL,4.06585916924596e-14,0.000496014669429521,1e-12,PASS
+R2 (Complex-Step),KCS oblique wave (chi=30 deg) wet subproblem,Complex-step (h = 1e-30),4.45207681805834e-16,NaN,1e-13,PASS
+R3 (Moving Bnd QS),ONRT curved wave moving intersection (QS),Central-FD V-curve minimum,1.68353200219275e-10,NaN,5e-07,PASS
+R3 (Moving Bnd FK),KCS curved wave moving intersection (Airy FK),Central-FD V-curve minimum,6.84384346454053e-10,0.0216844931327379,5e-07,PASS
+R4 (Near-Tangency),BoxBarge crest-deck grazing (||n x n_eta||<<1),Directional recomputed FD,7.79099751857728e-10,NaN,0.0005,PASS
+R5 (Deck Kink),BoxBarge exact deck-edge immersion (26.565 deg),One-sided D+/D- directional,8.28487057808387e-06,NaN,0.005,PASS

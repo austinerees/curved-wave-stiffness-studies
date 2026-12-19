@@ -1,0 +1,8 @@
+Item_ID,Generation_Script,Source_MAT_File,Numerical_Case,Manuscript_Section,Output_Filename
+Table 1,generate_all_tables.m,Certified_Benchmark_Hulls.mat,"All 5 benchmark hulls (Fine)",Sec. 2.5 / 3.1,Table1_Benchmark_Hulls_Certification.csv
+Table 2,generate_all_tables.m,Phase5_Verification_Results.mat,"5 canonical geometries L1-L4",Sec. 3.1,Table2_Canonical_Mesh_Convergence.csv
+Table 3,generate_all_tables.m,Phase5_Verification_Results.mat,"Regimes R1-R5 Jacobian audit",Sec. 3.1,Table3_Analytical_Jacobian_Verification.csv
+Table 4,generate_all_tables.m,Phase6_Validation_Results.mat,"Categories A, B, C error metrics",Sec. 3.2,Table4_Independent_Validation_Metrics.csv
+Table 5,generate_all_tables.m,Phase6_Validation_Results.mat + SGISC_Mesh_Sensitivity/*.mat,"IMO_BoxBarge & KCS Coarse/Medium/Fine SGISC vs ABS/CSI",Sec. 3.2,Table5_IMO_SGISC_Benchmark_Comparison.csv
+Table 6,generate_all_tables.m,Phase7_Experiments_Results.mat,"One-at-a-time + factorial attribution (KCS, ONRT)",Sec. 3.3,Table6_Controlled_Discrepancy_Attribution.csv
+Table 7,generate_all_tables.m,Phase7_Uncertainty_Results.mat + SGISC_Mesh_Sensitivity/*.mat,"Mesh, quadrature, KG, model-form, damping uncertainty",Sec. 3.4,Table7A_Uncertainty_KG_Reversal_KCS.csv; Table7C_SGISC_Mesh_Sensitivity_KCS.csv

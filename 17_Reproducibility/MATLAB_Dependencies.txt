@@ -1,0 +1,12 @@
+MATLAB_Release: R2026b Update 1 (Version 26.2)
+Required_Core_Product: MATLAB (Base MATLAB ONLY)
+Required_AddOn_Toolboxes: NONE
+Optional_Installed_Toolboxes_Detected_But_Not_Used_By_Solver:
+  - Signal Processing Toolbox (not called by any project script)
+  - Statistics and Machine Learning Toolbox (not called by any project script)
+External_MEX_or_ThirdParty_Packages: NONE (100% self-contained pure MATLAB .m source files)
+Random_Number_Generator_Control: rng(20261209, 'twister') (deterministic computational pipeline)
+Graphics_Export_APIs_Used:
+  - savefig (native editable MATLAB .fig)
+  - exportgraphics (600 DPI JPG, 600 DPI TIFF, and Vector PDF)
+  - print('-dsvg', '-vector') (genuine editable vector SVG)

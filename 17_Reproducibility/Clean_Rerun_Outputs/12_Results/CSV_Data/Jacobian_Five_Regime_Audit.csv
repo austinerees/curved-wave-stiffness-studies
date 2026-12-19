@@ -1,0 +1,8 @@
+RegimeID,Description,Observed_RelErr,Frozen_Tolerance,Pass
+R1_QS_BoxBarge,Closed-form sinusoidal wave (p_bnd=0),6.9813221273567e-15,1e-12,1
+R1_FK_BoxBarge,Closed-form Airy FK wave (p_bnd!=0),4.06562532155293e-14,1e-12,1
+R2_ComplexStep,Holomorphic wet-panel subproblem (h=1e-30),4.45207681805834e-16,1e-13,1
+R3_MovingBnd_QS,Curved moving boundary ONRT (QS),1.26668445533614e-10,5e-07,1
+R3_MovingBnd_FK,Curved moving boundary KCS (AiryFK),7.04806572999605e-10,5e-07,1
+R4_NearTangency,Near-tangential crest-deck grazing,9.48033564252592e-10,0.0005,1
+R5_DeckEdgeKink,Exact deck-edge immersion nonsmooth kink,8.28487057808387e-06,0.005,1

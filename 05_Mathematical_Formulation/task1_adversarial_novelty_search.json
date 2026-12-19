@@ -1,0 +1,434 @@
+[
+  {
+    "qid": "A01_WEC_Analytical_Nonlinear_FK",
+    "year": 2018,
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "title": "Analytical Formulation of Nonlinear Froude-Krylov Forces for Surging-Heaving-Pitching Point Absorbers",
+    "venue": "Volume 10: Ocean Renewable Energy",
+    "doi": "10.1115/omae2018-77072",
+    "abstract": "Accurate and computationally efficient mathematical models are fundamental for designing, optimizing, and controlling wave energy converters. Wave energy devices are likely to exhibit significant nonlinear behaviour, over their full operational envelope, so that nonlinear models may become indispensable. Froude-Krylov nonlinearities are of great importance in point absorbers but, in general, their calculation requires an often unacceptable increase in model complexity and computational time. However, if the body is assumed to be axisymmetric, it is possible to describe the whole geometry analy"
+  },
+  {
+    "qid": "A01_WEC_Analytical_Nonlinear_FK",
+    "year": 2018,
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "title": "Analytical representation of nonlinear Froude-Krylov forces for 3-DoF point absorbing wave energy devices",
+    "venue": "Ocean Engineering",
+    "doi": "10.1016/j.oceaneng.2018.07.020",
+    "abstract": ""
+  },
+  {
+    "qid": "A01_WEC_Analytical_Nonlinear_FK",
+    "year": 2017,
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "title": "Nonlinear Froude-Krylov and viscous drag representations for wave energy converters in the computation/fidelity continuum",
+    "venue": "Ocean Engineering",
+    "doi": "10.1016/j.oceaneng.2017.06.030",
+    "abstract": ""
+  },
+  {
+    "qid": "A01_WEC_Analytical_Nonlinear_FK",
+    "year": 2022,
+    "authors": "N. Faedo, G. Giorgi, J. V. Ringwood, G. Mattiazzo",
+    "title": "Optimal control of wave energy systems considering nonlinear Froude–Krylov effects: control-oriented modelling and moment-based control",
+    "venue": "Nonlinear Dynamics",
+    "doi": "10.1007/s11071-022-07530-3",
+    "abstract": "Abstract Motivated by the relevance of so-called nonlinear Froude–Krylov (FK) hydrodynamic effects in the accurate dynamical description of wave energy converters (WECs) under controlled conditions, and the apparent lack of a suitable control framework effectively capable of optimally harvesting ocean wave energy in such circumstances, we present, in this paper, an integrated framework to achieve such a control objective, by means of two main contributions. We first propose a data-based, control-oriented, modelling procedure, able to compute a suitable mathematical representation for nonlinear"
+  },
+  {
+    "qid": "A01_WEC_Analytical_Nonlinear_FK",
+    "year": 2017,
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "title": "Computationally efficient nonlinear Froude–Krylov force calculations for heaving axisymmetric wave energy point absorbers",
+    "venue": "Journal of Ocean Engineering and Marine Energy",
+    "doi": "10.1007/s40722-016-0066-2",
+    "abstract": ""
+  },
+  {
+    "qid": "A01_WEC_Analytical_Nonlinear_FK",
+    "year": 2018,
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "title": "Relevance of pressure field accuracy for nonlinear Froude–Krylov force calculations for wave energy devices",
+    "venue": "Journal of Ocean Engineering and Marine Energy",
+    "doi": "10.1007/s40722-017-0107-5",
+    "abstract": ""
+  },
+  {
+    "qid": "A02_FK_Jacobian_Stiffness_Offshore",
+    "year": 2022,
+    "authors": "Patrick Diehl, Robert Lipton",
+    "title": "Quasistatic Fracture using Nonlinear-Nonlocal Elastostatics with Explicit Tangent Stiffness Matrix",
+    "venue": "",
+    "doi": "10.31224/osf.io/3je6b",
+    "abstract": ""
+  },
+  {
+    "qid": "A02_FK_Jacobian_Stiffness_Offshore",
+    "year": 2018,
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "title": "Analytical Formulation of Nonlinear Froude-Krylov Forces for Surging-Heaving-Pitching Point Absorbers",
+    "venue": "Volume 10: Ocean Renewable Energy",
+    "doi": "10.1115/omae2018-77072",
+    "abstract": "Accurate and computationally efficient mathematical models are fundamental for designing, optimizing, and controlling wave energy converters. Wave energy devices are likely to exhibit significant nonlinear behaviour, over their full operational envelope, so that nonlinear models may become indispensable. Froude-Krylov nonlinearities are of great importance in point absorbers but, in general, their calculation requires an often unacceptable increase in model complexity and computational time. However, if the body is assumed to be axisymmetric, it is possible to describe the whole geometry analy"
+  },
+  {
+    "qid": "A02_FK_Jacobian_Stiffness_Offshore",
+    "year": "",
+    "authors": "Tong Ge",
+    "title": "Toeplitz Jacobian matrix and nonlinear dynamical systems",
+    "venue": "",
+    "doi": "10.5353/th_b3123486",
+    "abstract": ""
+  },
+  {
+    "qid": "A02_FK_Jacobian_Stiffness_Offshore",
+    "year": 2018,
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "title": "Analytical representation of nonlinear Froude-Krylov forces for 3-DoF point absorbing wave energy devices",
+    "venue": "Ocean Engineering",
+    "doi": "10.1016/j.oceaneng.2018.07.020",
+    "abstract": ""
+  },
+  {
+    "qid": "A02_FK_Jacobian_Stiffness_Offshore",
+    "year": 2019,
+    "authors": "Jurnan Schilder, Koen Dwarshuis, Marcel Ellenbroek, André de Boer",
+    "title": "The tangent stiffness matrix for an absolute interface coordinates floating frame of reference formulation",
+    "venue": "Multibody System Dynamics",
+    "doi": "10.1007/s11044-019-09689-x",
+    "abstract": ""
+  },
+  {
+    "qid": "A02_FK_Jacobian_Stiffness_Offshore",
+    "year": 1991,
+    "authors": "G. Shi, G.Z. Voyiadjis",
+    "title": "Geometrically nonlinear analysis of plates by assumed strain element with explicit tangent stiffness matrix",
+    "venue": "Computers &amp; Structures",
+    "doi": "10.1016/0045-7949(91)90185-o",
+    "abstract": ""
+  },
+  {
+    "qid": "A03_Shape_Derivative_Clipped_Surface_Hydrostatics",
+    "year": 2020,
+    "authors": "",
+    "title": "Review for \"An analytical solution of Reynolds equation for evaluating the characteristics of surface textured bearing\"",
+    "venue": "",
+    "doi": "10.1108/ilt-09-2019-0378/v3/review1",
+    "abstract": ""
+  },
+  {
+    "qid": "A03_Shape_Derivative_Clipped_Surface_Hydrostatics",
+    "year": 2020,
+    "authors": "",
+    "title": "Review for \"An analytical solution of Reynolds equation for evaluating the characteristics of surface textured bearing\"",
+    "venue": "",
+    "doi": "10.1108/ilt-09-2019-0378/v4/review1",
+    "abstract": ""
+  },
+  {
+    "qid": "A03_Shape_Derivative_Clipped_Surface_Hydrostatics",
+    "year": 2007,
+    "authors": "Y. Feldman, Y. Kligerman, I. Etsion",
+    "title": "Stiffness and Efficiency Optimization of a Hydrostatic Laser Surface Textured Gas Seal",
+    "venue": "Journal of Tribology",
+    "doi": "10.1115/1.2540120",
+    "abstract": "Microdimples generated by laser surface texturing (LST) can be used to enhance performance in hydrostatic gas-lubricated mechanical seals. This is achieved by applying microdimples with high area density over a certain portion of the sealing dam width adjacent to the high-pressure side, leaving the remaining portion untextured. The textured portion provides an equivalent larger gap that results in converging clearance in the direction of pressure drop and hence, hydrostatic pressure buildup, similar to that of a radial step seal. A mathematical model based on the solution of the Reynolds equat"
+  },
+  {
+    "qid": "A03_Shape_Derivative_Clipped_Surface_Hydrostatics",
+    "year": 1968,
+    "authors": "",
+    "title": "On the analytical and experimental investigation of a hydrostatic, axisymetric compliant-surface thrust bearing",
+    "venue": "Tribology",
+    "doi": "10.1016/s0041-2678(68)80711-0",
+    "abstract": ""
+  },
+  {
+    "qid": "A03_Shape_Derivative_Clipped_Surface_Hydrostatics",
+    "year": 2019,
+    "authors": "",
+    "title": "Review for \"An analytical solution of Reynolds equation for evaluating the characteristics of surface textured bearing\"",
+    "venue": "",
+    "doi": "10.1108/ilt-09-2019-0378/v1/review1",
+    "abstract": ""
+  },
+  {
+    "qid": "A03_Shape_Derivative_Clipped_Surface_Hydrostatics",
+    "year": 2025,
+    "authors": "Hans Bihs, Widar Weizhi Wang",
+    "title": "Non-Hydrostatic and Shock-Capturing Modeling of Free Surface Flow Driven Sediment Transport around Bridge Foundations",
+    "venue": "",
+    "doi": "10.5194/egusphere-egu25-20462",
+    "abstract": "Sediment transport problems in rivers often arise under conditions involving a dynamic and complex free surface. Local scour around hydraulic structures can pose significant threats to the stability and safety of riverine infrastructure during extreme discharge events. To date, computational fluid dynamics (CFD) software using the two-phase approach are used for such scenarios, which comes at the cost of significant computational resources. This contribution presents a non-hydrostatic Navier-Stokes equations solver on a &amp;#963;-coordinate grid that allows the grid to follow the variations o"
+  },
+  {
+    "qid": "A04_Wheeler_Stretching_FK_Free_Surface_Pressure",
+    "year": 2024,
+    "authors": "Malwin Wermbter, Moustafa Abdel-Maksoud",
+    "title": "Calculation of ship motions in steep waves with restoring and Froude-Krylov forces on an adaptive panel mesh with Gauss and analytic integration methods",
+    "venue": "Journal of Hydrodynamics",
+    "doi": "10.1007/s42241-024-0026-6",
+    "abstract": ""
+  },
+  {
+    "qid": "A04_Wheeler_Stretching_FK_Free_Surface_Pressure",
+    "year": 2017,
+    "authors": "José Miguel Rodrigues, C. Guedes Soares",
+    "title": "Ship Vertical Loads From Using an Adaptive Mesh Pressure Integration Technique for Froude-Krylov Forces Calculation",
+    "venue": "Volume 7A: Ocean Engineering",
+    "doi": "10.1115/omae2017-62613",
+    "abstract": "Dynamic vertical bending moments are determined for a military vessel hull in still water and under head waves, with a weakly nonlinear method. The domain for hydrostatic and undisturbed pressures integration is time-variant and generated with a quad-tree adaptive mesh algorithm, on which exact formulations for pressure on polygonal elements are used. Linear radiation and diffraction pressures, on another mesh superimposed with the aforementioned, are calculated with a frequency domain code. Results are compared with published experimental ones for small and large wave heights."
+  },
+  {
+    "qid": "A04_Wheeler_Stretching_FK_Free_Surface_Pressure",
+    "year": 2026,
+    "authors": "Fei Duan, Ning Ma, Jianwen Duan, Peijie Zhang",
+    "title": "A calculation method of ship instantaneous roll restoring arm in extreme sea conditions",
+    "venue": "Ocean Engineering",
+    "doi": "10.1016/j.oceaneng.2026.125080",
+    "abstract": ""
+  },
+  {
+    "qid": "A04_Wheeler_Stretching_FK_Free_Surface_Pressure",
+    "year": 2020,
+    "authors": "Sadaoki Matsui, Kyohei Shinomoto, Kei Sugimoto, Shinsaku Ashida",
+    "title": "Development of Simplified Formula of Froude-Krylov Force of 6-DOFs Acting on Monohull Ship 単胴船に作用する6自由度のFroude-Krylov力の簡易算式の開発",
+    "venue": "Journal of the Japan Society of Naval Architects and Ocean Engineers",
+    "doi": "10.2534/jjasnaoe.32.9",
+    "abstract": ""
+  },
+  {
+    "qid": "A04_Wheeler_Stretching_FK_Free_Surface_Pressure",
+    "year": 2019,
+    "authors": "José Miguel Rodrigues, C. Guedes Soares",
+    "title": "Ship Vertical Loads From Using an Adaptive Mesh Pressure Integration Technique for Froude–Krylov Forces Calculation",
+    "venue": "Journal of Offshore Mechanics and Arctic Engineering",
+    "doi": "10.1115/1.4040722",
+    "abstract": "Dynamic vertical bending moments are determined for a military vessel hull in still water and under head waves, with a weakly nonlinear method. The domain for hydrostatic and undisturbed pressures integration is time-variant and generated with a quad-tree adaptive mesh algorithm, on which exact formulations for pressure on polygonal elements are used. Linear radiation and diffraction pressures, on another mesh superimposed with the aforementioned one, are calculated with a frequency domain code. Results are compared with published experimental ones for small and large wave heights."
+  },
+  {
+    "qid": "A04_Wheeler_Stretching_FK_Free_Surface_Pressure",
+    "year": 2011,
+    "authors": "Jerzy Edward Matusiak",
+    "title": "On the non-linearities of ship's restoring and the Froude-Krylov wave load part",
+    "venue": "International Journal of Naval Architecture and Ocean Engineering",
+    "doi": "10.3744/jnaoe.2011.3.1.111",
+    "abstract": ""
+  },
+  {
+    "qid": "A05_Malenica_Hydrostatic_Restoring_Complete",
+    "year": 2014,
+    "authors": "Mohammed Khair Al-Solihat, Meyer Nahon",
+    "title": "Mooring and hydrostatic restoring of offshore floating wind turbine platforms",
+    "venue": "2014 Oceans - St. John's",
+    "doi": "10.1109/oceans.2014.7003269",
+    "abstract": ""
+  },
+  {
+    "qid": "A05_Malenica_Hydrostatic_Restoring_Complete",
+    "year": 2023,
+    "authors": "Y. Shao",
+    "title": "Recent Progress on A Complete and Consistent Second-order Wave Hydrodynamics Model for Floating Structures",
+    "venue": "10th Conference on Computational Methods in Marine Engineering",
+    "doi": "10.23967/marine.2023.086",
+    "abstract": ""
+  },
+  {
+    "qid": "A05_Malenica_Hydrostatic_Restoring_Complete",
+    "year": 2015,
+    "authors": "Mohammed Khair Al-Solihat, Meyer Nahon",
+    "title": "Nonlinear Hydrostatic Restoring of Floating Platforms",
+    "venue": "Journal of Computational and Nonlinear Dynamics",
+    "doi": "10.1115/1.4027718",
+    "abstract": "This paper provides a comprehensive theoretical analysis to determine the nonlinear hydrostatic restoring loads and stiffnesses of a floating offshore platform. A new approach is developed to calculate the buoyancy forces and the corresponding moments for general 3D displacements of offshore platforms that utilize cylindrical floaters, such as barge (rectangular cylinder), spar, tension leg platform (TLP), and semisubmersible (circular cylinders) offshore platforms. The exact buoyancy force magnitude and point of action (center of buoyancy) and hydrostatic restoring moments for general fully c"
+  },
+  {
+    "qid": "A05_Malenica_Hydrostatic_Restoring_Complete",
+    "year": "",
+    "authors": "Lucas Henrique Souza do Carmo",
+    "title": "A slender-body approach for computing second-order wave forces in seakeeping simulations of floating offshore wind turbines.",
+    "venue": "",
+    "doi": "10.11606/t.3.2021.tde-03022022-120253",
+    "abstract": ""
+  },
+  {
+    "qid": "A05_Malenica_Hydrostatic_Restoring_Complete",
+    "year": 2022,
+    "authors": "Zhengyang Pang, Aichun Feng, Zhiyu Jiang, Amrit Shankar Verma, Ke Chen",
+    "title": "Nonlinear Hydrostatic Restoring Characteristics of a Spar Floating Wind Turbine",
+    "venue": "Volume 5A: Ocean Engineering",
+    "doi": "10.1115/omae2022-78799",
+    "abstract": "Abstract Floating wind turbine technologies have worldwide applications. Regarding the wind turbine floater stability, there are three principal design philosophies: ballast-, buoyancy- and mooring-stabilized. Although linear hydrostatic stiffness coefficient has been applied in most hydro-aero-elastic codes, accurate calculation of the nonlinear hydrostatic restoring forces is important for the floating stability evaluation and load. This study selects a 5-megawatt spar floating wind turbine as a representative floater. The nonlinear hydrostatic stiffness coefficient for different heeling ang"
+  },
+  {
+    "qid": "A05_Malenica_Hydrostatic_Restoring_Complete",
+    "year": 2026,
+    "authors": "Serag-Eldin Abdelmoteleb, Øyvind Rogne, Veronica Krathe, Erin Bachynski-Polić, Thomas Sauder",
+    "title": "A multi-body approach for distributing first-order hydrodynamic and hydrostatic loads on flexible structures, with application to coupled simulations of large floating wind turbines",
+    "venue": "",
+    "doi": "10.2139/ssrn.6380350",
+    "abstract": "Optimized future floating wind turbines (FWTs) are expected to be both larger and relatively lighter than conventional offshore platforms, thus more flexible. The common practice of modeling the platform as a rigid body in coupled dynamic simulations of FWTs can then be questioned. Specifically, natural frequencies of the elastic modes of large flexible platforms can be close to the frequency range of excitation loads. Additionally, platform flexibility can have a significant effect on the natural modes involving significant tower deformation. Considering the platform’s flexibility in coupled "
+  },
+  {
+    "qid": "A06_Free_Trim_Schur_Complement_Metacentric",
+    "year": 2022,
+    "authors": "pttrim not provided",
+    "title": "[RETRACTED] PT Trim Fat Burn [CAUTION] PT Trim Effective &amp;amp; Natural Ingredients? Real Breakthrough Results? v1",
+    "venue": "",
+    "doi": "10.17504/protocols.io.b3e4qjgw",
+    "abstract": "[RETRACTED] (EXCLUSIVE OFFER) Click Here to View Pricing &amp; Availability of PT Trim Fat Burn"
+  },
+  {
+    "qid": "A06_Free_Trim_Schur_Complement_Metacentric",
+    "year": 2022,
+    "authors": "Keto Trim Fast",
+    "title": "[RETRACTED] Keto Trim Fast| Keto Trim Fast UK Reviews | Where to buy Keto Trim Fast! v1",
+    "venue": "",
+    "doi": "10.17504/protocols.io.b3mjqk4n",
+    "abstract": "[RETRACTED] verything whether or not it's standard or phony have explicit auxiliary impacts connected with it. Regardless,"
+  },
+  {
+    "qid": "A06_Free_Trim_Schur_Complement_Metacentric",
+    "year": 2018,
+    "authors": "",
+    "title": "",
+    "venue": "TRIM. Tordesillas, revista de investigación multidisciplinar",
+    "doi": "10.24197/trim.15.2018",
+    "abstract": ""
+  },
+  {
+    "qid": "A06_Free_Trim_Schur_Complement_Metacentric",
+    "year": 2020,
+    "authors": "",
+    "title": "",
+    "venue": "TRIM. Tordesillas, revista de investigación multidisciplinar",
+    "doi": "10.24197/trim.19.2020",
+    "abstract": ""
+  },
+  {
+    "qid": "A06_Free_Trim_Schur_Complement_Metacentric",
+    "year": 2019,
+    "authors": "",
+    "title": "",
+    "venue": "TRIM. Tordesillas, revista de investigación multidisciplinar",
+    "doi": "10.24197/trim.16.2019",
+    "abstract": ""
+  },
+  {
+    "qid": "A06_Free_Trim_Schur_Complement_Metacentric",
+    "year": 2018,
+    "authors": "",
+    "title": "",
+    "venue": "TRIM. Tordesillas, revista de investigación multidisciplinar",
+    "doi": "10.24197/trim.14.2018",
+    "abstract": ""
+  },
+  {
+    "qid": "A07_Soding_Polyhedral_Ship_Hydrostatics_Waves",
+    "year": 2003,
+    "authors": "A.B. Biran",
+    "title": "Linear ship response in waves",
+    "venue": "Ship Hydrostatics and Stability",
+    "doi": "10.1016/b978-075064988-9/50013-4",
+    "abstract": ""
+  },
+  {
+    "qid": "A07_Soding_Polyhedral_Ship_Hydrostatics_Waves",
+    "year": 2014,
+    "authors": "Adrian Biran, Rubén López-Pulido",
+    "title": "Linear Ship Response in Waves",
+    "venue": "Ship Hydrostatics and Stability",
+    "doi": "10.1016/b978-0-08-098287-8.00012-8",
+    "abstract": ""
+  },
+  {
+    "qid": "A07_Soding_Polyhedral_Ship_Hydrostatics_Waves",
+    "year": 2014,
+    "authors": "",
+    "title": "Ship Hydrostatics and Stability",
+    "venue": "Ship Hydrostatics and Stability",
+    "doi": "10.1016/b978-0-08-098287-8.00014-1",
+    "abstract": ""
+  },
+  {
+    "qid": "A07_Soding_Polyhedral_Ship_Hydrostatics_Waves",
+    "year": 2014,
+    "authors": "",
+    "title": "Ship Hydrostatics and Stability",
+    "venue": "Ship Hydrostatics and Stability",
+    "doi": "10.1016/b978-0-08-098287-8.00015-3",
+    "abstract": ""
+  },
+  {
+    "qid": "A07_Soding_Polyhedral_Ship_Hydrostatics_Waves",
+    "year": 2024,
+    "authors": "Adrian Biran, Rubén López-Pulido, Javier de Juana Gamo",
+    "title": "Linear Ship Response in Waves",
+    "venue": "Ship Hydrostatics and Stability",
+    "doi": "10.1016/b978-0-443-19145-9.50013-5",
+    "abstract": ""
+  },
+  {
+    "qid": "A07_Soding_Polyhedral_Ship_Hydrostatics_Waves",
+    "year": 2014,
+    "authors": "Adrian Biran, Rubén López-Pulido",
+    "title": "Stability in Waves",
+    "venue": "Ship Hydrostatics and Stability",
+    "doi": "10.1016/b978-0-08-098287-8.00009-8",
+    "abstract": ""
+  },
+  {
+    "qid": "A08_MSC_Circ_1652_Explanatory_Notes_SGISC",
+    "year": 2026,
+    "authors": "O. Nwafor, K. Garme, M. Palmquist",
+    "title": "Revisiting second-generation intact stability criteria level 2 for pure loss of stability and parametric roll: A sensitivity study",
+    "venue": "Innovations in Maritime Technology and Engineering",
+    "doi": "10.1201/9781003795490-5",
+    "abstract": ""
+  },
+  {
+    "qid": "A08_MSC_Circ_1652_Explanatory_Notes_SGISC",
+    "year": 2022,
+    "authors": "J Y Park, M S Jang, H G Park",
+    "title": "DEVELOPMENT OF CAD BASED STABILITY CALCULATION SOFTWARE FOR PURE-LOSS OF STABILITY AND PARAMETRIC ROLLING FAILURE MODE OF 2ND GENERATION INTACT STABILITY CRITERIA",
+    "venue": "ICCAS 2022",
+    "doi": "10.3940/rina.iccas.2022.29",
+    "abstract": "Although the IMO mandates IS Code Part A to build and operate ships, ship safety is not guaranteed due to the problem of dynamic stability. So, IMO prepared the second-generation stability standard with five modes. However, since the software supporting the second-generation stability calculation is insufficient, CAD-based stability calculation SW that supports the second-generation stability calculation was developed. And in this paper, we calculated the change in resilience by waves, and calculated the restoration performance in Pure-Loss of Stability and Parametric Rolling Failure Mode."
+  },
+  {
+    "qid": "A08_MSC_Circ_1652_Explanatory_Notes_SGISC",
+    "year": "",
+    "authors": "Arman Ariffin",
+    "title": "An analysis on second generation intact stability criteria",
+    "venue": "",
+    "doi": "10.70675/16776c71z030cz41d5za751z7d394dab4383",
+    "abstract": "Etude des critères de seconde génération de la stabilité du navire à l'état intact Le Sous-comité de la conception et de la construction navale de l'Organisation maritime internationale (OMI) a entrepris l'élaboration de critères de stabilité intacts de deuxième génération (SGISC). Le SGISC est une règle supplémentaire qui complète les règles actuelles.En outre, ces critères sont structurés en trois niveaux, à savoir le premier niveau, le deuxième niveau et l'évaluation directe. Les procédures d'évaluation directe pour chaque échec de stabilité sont développées avec la technologie de pointe la"
+  },
+  {
+    "qid": "A08_MSC_Circ_1652_Explanatory_Notes_SGISC",
+    "year": 2017,
+    "authors": "François Grinnaert, Jean-Yves Billard, Jean-Marc Laurens",
+    "title": "An energy analysis of parametric roll for application to the second generation intact stability criteria",
+    "venue": "Journal of Marine Science and Technology",
+    "doi": "10.1007/s00773-017-0444-z",
+    "abstract": ""
+  },
+  {
+    "qid": "A08_MSC_Circ_1652_Explanatory_Notes_SGISC",
+    "year": 2020,
+    "authors": "Jaeho Chung, Dong Min Shin, Won-Don Kim, Byung Young Moon",
+    "title": "Current Status of the 2nd Generation of Intact Stability: Investigation of the Pure Loss of Stability and Parametric Roll Mode",
+    "venue": "Journal of Ocean Engineering and Technology",
+    "doi": "10.26748/ksoe.2019.047",
+    "abstract": ""
+  },
+  {
+    "qid": "A08_MSC_Circ_1652_Explanatory_Notes_SGISC",
+    "year": 2019,
+    "authors": "Ferdi Çakıcı",
+    "title": "A Numerical Application of Ship Parametric Roll under Second Generation Stability Criteria",
+    "venue": "Journal of ETA Maritime Science",
+    "doi": "10.5505/jems.2019.75537",
+    "abstract": ""
+  }
+]

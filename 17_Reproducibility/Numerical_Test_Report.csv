@@ -1,0 +1,17 @@
+Test_Identifier,Category,Observed_Value,Acceptance_Threshold,Pass,Primary_vs_Clean_AbsDiff
+UT01_Kinematics_Orthogonality,Unit Test,1.30648458196063e-16,1e-14,1,0
+UT02_WaveField_GradP_ComplexStep,Unit Test,1.99532565125851e-16,1e-14,1,0
+UT03_InteriorCrest_Detection,Unit Test,187078.536437618,100,1,0
+UT04_SchurComplement_dGZdphi,Unit Test,2.91387408940116e-09,1e-06,1,0
+Verif_R1_BoxBarge_WaveJac_QS,Gate G5 Regime 1,6.9813221273567e-15,1e-12,1,4.34717626668622e-17
+Verif_R1_BoxBarge_WaveJac_AiryFK,Gate G5 Regime 1,4.06562532155293e-14,1e-12,1,2.33847693026003e-18
+Verif_R2_KCS_Oblique_ComplexStep,Gate G5 Regime 2,4.45207681805834e-16,1e-13,1,0
+Verif_R3_ONRT_MovingBnd_QS,Gate G5 Regime 3,1.26668445533614e-10,5e-07,1,0
+Verif_R3_KCS_MovingBnd_AiryFK,Gate G5 Regime 3,7.04806572999605e-10,5e-07,1,0
+Verif_R4_NearTangency_Grazing,Gate G5 Regime 4,9.48033564252592e-10,0.0005,1,0
+Verif_R5_DeckEdge_Nonsmooth_Kink,Gate G5 Regime 5,8.28487057808387e-06,0.005,1,0
+Verif_SmoothCurved_MinOrder_pObs,Gate G5 Order,1.98309979836399,1.8,1,0
+Valid_CatB1_KCS_PL2_CR1,Gate G6 Cat B1,0.00658540800658541,0.06,1,0
+Valid_CatB2_ONRT_WaveGZw_NRMSE_Pct,Gate G6 Cat B2,11.6547473712719,12,1,0
+Valid_CatC1_DTMB5512_Decay_NRMSE_Pct,Gate G6 Cat C1,1.1023804608642,5,1,0
+CleanRerun_Bitwise_Parity_MaxDiff,Gate G9 Parity,4.34717626668622e-17,1e-12,1,4.34717626668622e-17

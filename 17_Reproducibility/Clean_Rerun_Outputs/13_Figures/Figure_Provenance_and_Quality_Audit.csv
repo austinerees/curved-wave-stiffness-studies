@@ -1,0 +1,11 @@
+Figure_ID,Width_cm,Height_cm,JPG_Width_px,JPG_Height_px,Effective_DPI,SVG_Vector_Verified,Source_Dataset,Scientific_Case,Manuscript_Section
+Fig01_Coordinate_CurvedWave_Domain,16,7.8,4851,2352,770.1,1,Certified_Benchmark_Hulls.mat,"3D CAD KCS curved-wave pressure + level-set schematic",Sec. 2.1-2.2
+Fig02_CurvedPanel_Clipping_and_Workflow,16,7.6,4160,1801,660.4,1,Analytical methodology schematic,"Curved clipping + damped-Newton Schur workflow",Sec. 2.2-2.4
+Fig03_Canonical_Verification_Convergence,16,7.8,4343,1955,689.5,1,Phase5_Verification_Results.mat,"4-level canonical convergence + 0-85 deg BoxBarge GZ",Sec. 3.1
+Fig04_Analytical_Jacobian_VCurve_Audit,16,7.8,4246,1957,674.1,1,Phase5_Verification_Results.mat,"Central-FD V-curve + 5-regime Jacobian audit",Sec. 3.1
+Fig05_Benchmark_Hulls_3D_Meshes,16,6.9,5513,2017,875.2,1,Certified_Benchmark_Hulls.mat,"3D CAD hull geometries of all 5 benchmark vessels",Sec. 2.5
+Fig06_Independent_Validation_Benchmarks,16,11.1,4307,2876,683.7,1,Phase6_Validation_Results.mat,"Categories B1, B2, B3, C1 validation comparisons",Sec. 3.2
+Fig07_Nonlinear_3D_GZ_Manifolds,16,10.2,4224,2624,670.6,1,Phase7_Experiments_Results.mat,"3D GZ and equilibrium trim manifolds on KCS & ONRT",Sec. 3.3
+Fig08_Controlled_Attribution_and_Convergence,16,11.1,4146,2864,658.2,1,Phase7_Experiments_Results.mat,"Task 6 attribution + H1/H2/H3 experimental proof",Sec. 3.3
+Fig09_Oblique_Wave_Asymmetric_Restoring,7.375,7.5,1862,1864,641.3,1,Phase6_Validation_Results.mat,"DTMB 5415 chi=45 deg broken port-starboard symmetry",Sec. 3.3
+Fig10_SGISC_and_Uncertainty_Reversal,16,7.15,4103,1771,651.4,1,Phase7_Uncertainty_Results.mat,"KCS KG reversal + wave model-form & damping sensitivity",Sec. 3.4

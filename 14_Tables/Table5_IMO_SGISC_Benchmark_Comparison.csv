@@ -1,0 +1,13 @@
+Vessel,SGISC_Quantity,ABS_2022,CSI_2022,Proposed_3D_Coarse,Proposed_3D_Medium,Proposed_3D_Fine,IMO_Limit,Outcome_ABS_CSI_Prop
+IMO_BoxBarge,"Calm GM [m]",2.167,2.167,2.167,2.167,2.167,N/A,"Ref. / Ref. / Ref."
+IMO_BoxBarge,"PL1 GM_min [m]",2.167,2.167,2.165,2.165,2.165,> 0.05,"Pass / Pass / Pass"
+IMO_BoxBarge,"PL2 max(CR1,CR2) [-]",0.03,0,0,0,0,<= 0.06,"Pass / Pass / Pass"
+IMO_BoxBarge,"PR1 dGM/GM [-]",0,0,0,0,0,<= 1.23,"Pass / Pass / Pass"
+IMO_BoxBarge,"PR2 C1 / C2 [-]",0,0,0,0,0,<= 0.06/0.025,"Pass / Pass / Pass"
+KCS,"Calm GM [m]",1.327,1.303,1.483,1.371,1.316,N/A,"Ref. / Ref. / Ref."
+KCS,"PL1 GM_min [m]",-1.062,-0.76,-0.553,-0.66,-0.708,> 0.05,"Fail / Fail / Fail"
+KCS,"PL2 CR1 [-]",0.045,0.04,0.0066,0.0088,0.0159,<= 0.06,"Pass / Pass / Pass"
+KCS,"PL2 CR2 [-]",0,0,0.0202,0.0202,0.0916,<= 0.06,"Pass / Pass / Pass (C,M); Fail (F)"
+KCS,"PR1 dGM/GM [-]",0.747,0.94,0.718,0.769,0.797,<= 0.354,"Fail / Fail / Fail"
+KCS,"PR2 C1 [-]",0.436,0.436,0.216,0.425,0.433,<= 0.06,"Fail / Fail / Fail"
+KCS,"PR2 C2 [-]",0.062,0.12,0.0347,0.0364,0.0415,<= 0.025,"Fail / Fail / Fail"

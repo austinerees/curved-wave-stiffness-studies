@@ -1,0 +1,75 @@
+[
+  {
+    "doi": "10.1007/s42241-024-0026-6",
+    "title": "Calculation of ship motions in steep waves with restoring and Froude-Krylov forces on an adaptive panel mesh with Gauss and analytic integration methods",
+    "authors": "Malwin Wermbter, Moustafa Abdel-Maksoud",
+    "journal": "Journal of Hydrodynamics",
+    "volume": "36",
+    "issue": "2",
+    "page": "275-289",
+    "year": 2024,
+    "cr_abstract": "",
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1016/j.oceaneng.2026.125080",
+    "title": "A calculation method of ship instantaneous roll restoring arm in extreme sea conditions",
+    "authors": "Fei Duan, Ning Ma, Jianwen Duan, Peijie Zhang",
+    "journal": "Ocean Engineering",
+    "volume": "356",
+    "issue": "",
+    "page": "125080",
+    "year": 2026,
+    "cr_abstract": "",
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1016/j.oceaneng.2018.07.020",
+    "title": "Analytical representation of nonlinear Froude-Krylov forces for 3-DoF point absorbing wave energy devices",
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "journal": "Ocean Engineering",
+    "volume": "164",
+    "issue": "",
+    "page": "749-759",
+    "year": 2018,
+    "cr_abstract": "",
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1007/s11071-022-07530-3",
+    "title": "Optimal control of wave energy systems considering nonlinear Froude–Krylov effects: control-oriented modelling and moment-based control",
+    "authors": "N. Faedo, G. Giorgi, J. V. Ringwood, G. Mattiazzo",
+    "journal": "Nonlinear Dynamics",
+    "volume": "109",
+    "issue": "3",
+    "page": "1777-1804",
+    "year": 2022,
+    "cr_abstract": "<jats:title>Abstract</jats:title><jats:p>Motivated by the relevance of so-called nonlinear Froude–Krylov (FK) hydrodynamic effects in the accurate dynamical description of wave energy converters (WECs) under controlled conditions, and the apparent lack of a suitable control framework effectively capable of optimally harvesting ocean wave energy in such circumstances, we present, in this paper, an integrated framework to achieve such a control objective, by means of two main contributions. We first propose a data-based, control-oriented, modelling procedure, able to compute a suitable mathematical representation for nonlinear FK effects, fully compatible with state-of-the-art control procedures. Secondly, we propose a <jats:italic>moment-based</jats:italic> optimal control solution, capable of transcribing the energy-maximising optimal control problem for WECs subject to nonlinear FK effects, by incorporating the corresponding data-based FK model via moment-based theory, with real-time capabilities. We illustrate the application of the proposed framework, including energy absorption performance, by means of a comprehensive case study, comprising both the data-based modelling, and the optimal moment-based control of a heaving point absorber WEC subject to nonlinear FK forces.</jats:p>",
+    "oa_abstract": "Motivated by the relevance of so-called nonlinear Froude–Krylov (FK) hydrodynamic effects in the accurate dynamical description of wave energy converters (WECs) under controlled conditions, and the apparent lack of a suitable control framework effectively capable of optimally harvesting ocean wave energy in such circumstances, we present, in this paper, an integrated framework to achieve such a control objective, by means of two main contributions. We first propose a data-based, control-oriented, modelling procedure, able to compute a suitable mathematical representation for nonlinear FK effects, fully compatible with state-of-the-art control procedures. Secondly, we propose a moment-based optimal control solution, capable of transcribing the energy-maximising optimal control problem for WECs subject to nonlinear FK effects, by incorporating the corresponding data-based FK model via moment-based theory, with real-time capabilities. We illustrate the application of the proposed framework, including energy absorption performance, by means of a comprehensive case study, comprising both the data-based modelling, and the optimal moment-based control of a heaving point absorber WEC subject to nonlinear FK forces.",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s11071-022-07530-3.pdf"
+  },
+  {
+    "doi": "10.1007/s40722-017-0107-5",
+    "title": "Relevance of pressure field accuracy for nonlinear Froude–Krylov force calculations for wave energy devices",
+    "authors": "Giuseppe Giorgi, John V. Ringwood",
+    "journal": "Journal of Ocean Engineering and Marine Energy",
+    "volume": "4",
+    "issue": "1",
+    "page": "57-71",
+    "year": 2018,
+    "cr_abstract": "",
+    "oa_url": "https://mural.maynoothuniversity.ie/id/eprint/12451/1/JR-Relevance-2018.pdf"
+  },
+  {
+    "doi": "10.1007/s00773-017-0444-z",
+    "title": "An energy analysis of parametric roll for application to the second generation intact stability criteria",
+    "authors": "François Grinnaert, Jean-Yves Billard, Jean-Marc Laurens",
+    "journal": "Journal of Marine Science and Technology",
+    "volume": "22",
+    "issue": "3",
+    "page": "587-600",
+    "year": 2017,
+    "cr_abstract": "",
+    "oa_url": "https://ensta.hal.science/hal-01699481v1/file/Grinnaert2017.pdf"
+  }
+]

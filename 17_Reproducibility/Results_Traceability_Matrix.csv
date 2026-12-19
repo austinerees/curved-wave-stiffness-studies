@@ -1,0 +1,18 @@
+Manuscript_Item,MATLAB_Script,Input_MAT_Dataset,Numerical_Case_Description,Manuscript_Section,Exported_Deliverable
+Figure 1,generate_all_figures.m,Certified_Benchmark_Hulls.mat,"3D CAD KCS curved-wave pressure + level-set schematic",Sec. 2.1-2.2,Fig01_Coordinate_CurvedWave_Domain.jpg / .pdf / .svg / .tif / .fig
+Figure 2,generate_all_figures.m,Analytical methodology schematic,"Curved clipping + damped-Newton Schur workflow",Sec. 2.2-2.4,Fig02_CurvedPanel_Clipping_and_Workflow.jpg / .pdf / .svg / .tif / .fig
+Figure 3,generate_all_figures.m,Phase5_Verification_Results.mat,"4-level canonical convergence + 0-85 deg BoxBarge GZ",Sec. 3.1,Fig03_Canonical_Verification_Convergence.jpg / .pdf / .svg / .tif / .fig
+Figure 4,generate_all_figures.m,Phase5_Verification_Results.mat,"Central-FD V-curve + 5-regime Jacobian audit",Sec. 3.1,Fig04_Analytical_Jacobian_VCurve_Audit.jpg / .pdf / .svg / .tif / .fig
+Figure 5,generate_all_figures.m,Certified_Benchmark_Hulls.mat,"3D CAD hull geometries of all 5 benchmark vessels",Sec. 2.5,Fig05_Benchmark_Hulls_3D_Meshes.jpg / .pdf / .svg / .tif / .fig
+Figure 6,generate_all_figures.m,Phase6_Validation_Results.mat,"Categories B1, B2, B3, C1 validation comparisons",Sec. 3.2,Fig06_Independent_Validation_Benchmarks.jpg / .pdf / .svg / .tif / .fig
+Figure 7,generate_all_figures.m,Phase7_Experiments_Results.mat,"3D GZ and equilibrium trim manifolds on KCS & ONRT",Sec. 3.3,Fig07_Nonlinear_3D_GZ_Manifolds.jpg / .pdf / .svg / .tif / .fig
+Figure 8,generate_all_figures.m,Phase7_Experiments_Results.mat,"Task 6 attribution + H1/H2/H3 experimental proof",Sec. 3.3,Fig08_Controlled_Attribution_and_Convergence.jpg / .pdf / .svg / .tif / .fig
+Figure 9,generate_all_figures.m,Phase6_Validation_Results.mat,"DTMB 5415 chi=45 deg broken port-starboard symmetry",Sec. 3.3,Fig09_Oblique_Wave_Asymmetric_Restoring.jpg / .pdf / .svg / .tif / .fig
+Figure 10,generate_all_figures.m,Phase7_Uncertainty_Results.mat + SGISC_Mesh_Sensitivity/*.mat,"KCS KG reversal + wave model-form & damping sensitivity",Sec. 3.4,Fig10_SGISC_and_Uncertainty_Reversal.jpg / .pdf / .svg / .tif / .fig
+Table 1,generate_all_tables.m,Certified_Benchmark_Hulls.mat,"All 5 benchmark hulls (Fine)",Sec. 2.5,Table1_Benchmark_Hulls_Certification.csv
+Table 2,generate_all_tables.m,Phase5_Verification_Results.mat,"5 canonical geometries L1-L4",Sec. 3.1,Table2_Canonical_Mesh_Convergence.csv
+Table 3,generate_all_tables.m,Phase5_Verification_Results.mat,"Regimes R1-R5 Jacobian audit",Sec. 3.1,Table3_Analytical_Jacobian_Verification.csv
+Table 4,generate_all_tables.m,Phase6_Validation_Results.mat,"Categories A, B, C error metrics",Sec. 3.2,Table4_Independent_Validation_Metrics.csv
+Table 5,generate_all_tables.m,Phase6_Validation_Results.mat + SGISC_Mesh_Sensitivity/*.mat,"IMO_BoxBarge & KCS Coarse/Medium/Fine SGISC vs ABS/CSI",Sec. 3.2,Table5_IMO_SGISC_Benchmark_Comparison.csv
+Table 6,generate_all_tables.m,Phase7_Experiments_Results.mat,"One-at-a-time + factorial attribution (KCS, ONRT)",Sec. 3.3,Table6_Controlled_Discrepancy_Attribution.csv
+Table 7,generate_all_tables.m,Phase7_Uncertainty_Results.mat + SGISC_Mesh_Sensitivity/*.mat,"Mesh, quadrature, KG, model-form, damping uncertainty",Sec. 3.4,Table7A_Uncertainty_KG_Reversal_KCS.csv; Table7C_SGISC_Mesh_Sensitivity_KCS.csv
